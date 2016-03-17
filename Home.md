@@ -2,7 +2,8 @@
 
 "Getting started with Spark Dataframes"
 
-Goals 
+Goals
+
 1. Parallel processing motivation?
 
 1. Background on Spark's development, relate to what Hadoop and Apache are and how they interoperate. Goal is to provide context to people on what tools they might be interested in. Show Hadoop Ecosystem list (gently, not as a checklist to know all).
