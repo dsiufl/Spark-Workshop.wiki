@@ -14,7 +14,7 @@ Goals
 
 1. Explanation of how to read the documentation - what function scope already is in pydoc, how to use imports to emulate it
 
-1. Example use cases - NO WORD COUNT!, histogram generation, data cube, machine learning?
+1. Example use cases - NO WORD COUNT!, histogram generation, data cube, machine learning, user-defined aggregates?
 
 1. Pointers to where to learn about executor & memory tuning - they will later. Good transition to running on a cluster with larger data?
 
