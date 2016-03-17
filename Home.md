@@ -19,3 +19,10 @@ Goals
 1. Pointers to where to learn about executor & memory tuning - they will later. Good transition to running on a cluster with larger data?
 
 1. Demo cluster submission. Make the code operatable with just file name changes.
+
+
+# Refs
+
+http://www.infoworld.com/article/3045593/it-jobs/stack-overflow-survey-javascript-reigns-female-developers-mia.html?google_editors_picks=true
+
+"The second biggest gainer is Apache Spark, the in-memory data processing framework commonly used with Hadoop. (Biggest loser: Windows Phone. Who's shocked?) Spark also cracked the top of another list: Technology that garners the highest-paid talent. A good Spark dev can command as much as $125,000 a year, thanks to its wide use in finance. But JavaScript devs didn't do too badly, with the average pay for a full-stack JS developer just south of $100,000 a year."
