@@ -21,6 +21,12 @@ Goals
 1. Demo cluster submission. Make the code operatable with just file name changes.
 
 
+
+# Story
+
+TF-IDF-based cosine clustering? A case where we could do (n 2) operations in a loop or w/ Spark to compare times? Contrived and inefficient...
+
+
 # Refs
 
 http://www.infoworld.com/article/3045593/it-jobs/stack-overflow-survey-javascript-reigns-female-developers-mia.html?google_editors_picks=true
