@@ -24,7 +24,7 @@ Goals
 
 # Story
 
-TF-IDF-based cosine clustering? A case where we could do (n 2) operations in a loop or w/ Spark to compare times? Contrived and inefficient...
+TF-IDF-based cosine clustering? A case where we could do (n 2) operations in a loop or w/ Spark to compare times? Contrived and inefficient... Would be a good opportunity to talk about dimensionality reduction (this drifts away from core of workshop though - algorithms is not what we're doing)
 
 
 # Refs
